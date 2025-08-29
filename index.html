@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Card Game</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="poker-table">
+
+    <div class="screen js-start-screen visible">
+        <div class="title-card">
+            <h1>MEMORY GAME</h1>
+            <p>Poker Edition</p>
+        </div>
+        <div class="game-modes">
+            <button class="btn js-start-button" >Regular Game</button>
+            <button class="btn js-time-trial-button"> Time Trial</button>
+        </div>
+
+    </div>
+
+    <div class="screen js-rules-screen">
+        <div class="rules-container js-rules-container">
+
+        </div>
+    </div>
+    <div class="screen js-game-screen">
+        <header class="game-hud">
+            <div class="hud-item">
+                <h3>TIME</h3>
+                <span id="time-value"><span class="js-hour"></span><span class="js-minute"></span><span class="js-second"></span></span>
+            </div>
+        </header>
+
+        <main class="game-board js-game-board">
+
+            </main>
+
+            
+
+        <footer class="game-controls">
+            <button class="btn btn-secondary js-quit-button">Quit</button>
+            <button class="btn js-try-again-button">Try Again</button>
+        </footer>
+    </div>
+    
+    <div class="screen name-screen js-name-regular-screen">
+        <div class="scoreboard-container">
+            <h2>Enter Your Name</h2>
+             <input class="name-input js-name-regular-input" type="text">
+            </div> 
+        </div>
+    </div>
+
+    <div class="screen name-screen js-name-trial-screen">
+        <div class="scoreboard-container">
+            <h2>Enter Your Name</h2>
+             <input class="name-input js-name-trial-input" type="text">
+            </div> 
+        </div>
+    </div>
+
+
+    <div class="screen scoreboard-screen js-scoreboard-screen">
+        <div class="scoreboard-container">
+            <h2>Scoreboard</h2>
+            <div class="scoreboard-list js-scoreboard-list">
+
+            </div>
+            <footer class="game-controls">
+                <button class="btn btn-secondary js-quit-score-button">Quit</button>
+                <button class="btn js-play-again-button">Play Again</button>
+                <buton class="btn btn-secondary js-back-button">Back</buton>
+                <buton class="btn btn-secondary js-next-button">Next</buton>
+            </footer>
+        </div>
+    </div>
+        <div class="screen js-message-screen">
+        <div class="congrats-container js-message-container">
+            <p class="message-paragraph">  You have failed. Better luck next time!!!</p>
+            </div>
+        
+
+        <footer class="game-controls">
+            <button class="btn btn-secondary js-quit-message-button">Quit</button>
+        </footer>
+    </div>
+
+
+    <script src="scripts/app.js" type="module"></script>
+  </body>
+</html>
+
+
+<!--blandatmosphere-->
